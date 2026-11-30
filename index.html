@@ -1,4 +1,4 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#16201C"><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#C8412C"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Allenamento"><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
 <title>Blocco 8 settimane</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,6 +37,9 @@ button{font:inherit;color:inherit}
 
 /* Header */
 header{display:grid;gap:14px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand>div{min-width:0}
+.logo{width:clamp(52px,12vw,68px);height:auto;flex:none;display:block}
 .sum{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end}
 .bigpct{font-family:var(--display);font-size:3rem;font-weight:700;line-height:.9;font-variant-numeric:tabular-nums}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;flex:1 1 220px;min-width:0;align-self:center}
@@ -185,8 +188,16 @@ body.locked{overflow:hidden}
 
 <div class="wrap" id="main">
   <header>
-    <span class="eyebrow">Corsa 5–10 km + palestra · 8 settimane</span>
-    <h1>Blocco 8 settimane</h1>
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 512 512" role="img" aria-label="Logo: pista di atletica con un manubrio">
+        <rect width="512" height="512" rx="112" fill="#C8412C"/>
+        <rect x="64" y="128" width="384" height="256" rx="128" fill="none" stroke="#FFFFFF" stroke-width="30"/>
+        <rect x="108" y="172" width="296" height="168" rx="84" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-opacity=".5"/>
+        <g fill="#16201C"><rect x="168" y="245" width="176" height="22" rx="6"/><rect x="150" y="204" width="30" height="104" rx="9"/><rect x="124" y="222" width="24" height="68" rx="8"/><rect x="332" y="204" width="30" height="104" rx="9"/><rect x="364" y="222" width="24" height="68" rx="8"/></g>
+      </svg>
+      <div><span class="eyebrow">Corsa 5–10 km + palestra · 8 settimane</span>
+      <h1>Blocco 8 settimane</h1></div>
+    </div>
     <div class="sum">
       <div><div class="bigpct mono" id="pct">0%</div><span class="eyebrow" id="cnt">0 / 0 sedute</span></div>
       <div class="bar" aria-hidden="true"><i id="barfill"></i></div>
